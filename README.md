@@ -24,7 +24,7 @@ Trust or Bluff is a card game where players try to keep a running total below 10
 
 ### Game Flow
 
-1. **Coin Flip** decides who starts; players then alternate turns
+1. **First Turn:** Human player always goes first in the first round; in subsequent rounds, the winner of the previous round goes first. Players then alternate turns
 2. **On Your Turn:** Place one card in the center (face-up or face-down if bluffing)
 3. **Running Total:** The card's value is added to a running total
 4. **Bluffing:** If you bluff, you declare the true or fake value of the card
@@ -70,7 +70,7 @@ Each player can bluff once per game initially. Players can earn extra bluffs by:
 - **Earn More Bluffs:** Playing honestly when expected can reward you with extra bluff opportunities
 - **Zero Bluff Strategy:** Claiming a 0 is risky—if you're caught lying, your opponent can steal that valuable card!
 
-## The Adaptive AI
+## Adaptive AI
 
 The AI opponent doesn't just play randomly—it **learns and adapts** to your playstyle:
 
@@ -81,13 +81,7 @@ The AI opponent doesn't just play randomly—it **learns and adapts** to your pl
 
 The more you play, the smarter the AI becomes. Can you outsmart an opponent that's constantly learning from your every move?
 
-## Victory Conditions
+## Who wins?
 
 - **You Win:** If the AI causes the total to exceed 9
 - **AI Wins:** If you cause the total to exceed 9
-
-Remember: In Trust or Bluff, every card matters, every decision counts, and one perfectly timed bluff can mean the difference between victory and defeat.
-
----
-
-*Will you play it straight, or will you bluff your way to victory?*
